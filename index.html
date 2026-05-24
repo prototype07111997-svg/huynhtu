@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+    <p>
+      Format: username:password
+    </p>
+  </section>
+
+  <section class="controls">
+
+    <div class="rule-panel">
+      <h3>⚡ Rules</h3>
+
+      <div id="rulesContainer"></div>
+    </div>
+
+    <div class="settings-panel">
+
+      <label>
+        Mutation Depth
+        <input type="number" id="depth" value="2" min="1" max="4" />
+      </label>
+
+      <label>
+        Max Results
+        <input type="number" id="maxResults" value="100000" />
+      </label>
+
+      <label>
+        Chunk Size
+        <input type="number" id="chunkSize" value="500" />
+      </label>
+
+    </div>
+
+  </section>
+
+  <section class="buttons">
+    <button id="generateBtn">
+      ⚡ Generate
+    </button>
+
+    <button id="downloadBtn">
+      ⬇ Download
+    </button>
+
+    <button id="clearBtn">
+      🗑 Clear
+    </button>
+  </section>
+
+  <section class="progress-wrap">
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <span id="progressText">
+      0%
+    </span>
+  </section>
+
+  <section class="stats">
+    <div>
+      Accounts: <span id="accCount">0</span>
+    </div>
+
+    <div>
+      Variants: <span id="variantCount">0</span>
+    </div>
+  </section>
+
+  <pre id="output">
+Chưa có dữ liệu.
+  </pre>
+
+</div>
+
+<script src="rules.js"></script>
+<script src="utils.js"></script>
+<script src="export.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
